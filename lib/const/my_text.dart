@@ -1,0 +1,21 @@
+const String bmi = 'BMI';
+const String calculator = 'Calculator';
+const String continueText = 'Continue';
+const String calculate = 'Calculate';
+const String yourBmi = 'Your BMI';
+const String pleaseChooseYourGender = 'Please choose your gender';
+const String pleaseModifyTheValues = 'Please Modify the values';
+const String gender = 'Gender';
+const String male = 'Male';
+const String female = 'Female';
+const String heightCm = 'Height(cm)';
+const String height = 'Height';
+const String weightKg = 'Weight(kg)';
+const String weight = 'Weight';
+const String healthyWeightForTheHeight = 'Healthy weight for the height:';
+const String age = 'Age';
+const String yourBmiIs = 'Your BMI:';
+const String close = 'Close';
+
+const String maleIconPath = 'assets/images/maleIcon.png';
+const String femaleIconPath = 'assets/images/femaleIcon.png';
